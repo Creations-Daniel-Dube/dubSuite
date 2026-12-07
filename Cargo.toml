@@ -1,6 +1,6 @@
 [package]
 name = "dubSuite"
-version = "1.4.2500"
+version = "1.5.3000"
 edition = "2024"
 description = "Lanceur des applications dub"
 publish = false

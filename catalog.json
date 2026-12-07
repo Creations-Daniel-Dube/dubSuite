@@ -15,7 +15,7 @@
     },
     {
       "id": "developpement",
-      "title": "Logiciels en cours de développement"
+      "title": "Logiciels en cours de développement (BETA)"
     },
     {
       "id": "bientot",
@@ -59,28 +59,28 @@
     },
     {
       "id": "dubSeeStar",
-      "name": "dubSeeStar (en cours de développement)",
+      "name": "dubseestar",
       "mark": "dSS",
-      "summary": "Application de contrôle SeeStar",
+      "summary": "Application de contrôle SeeStar (Alpaca + JSON-RPC)",
       "repo": "Creations-Daniel-Dube/dubSeeStar",
-      "exe": "dubSeeStar.exe",
+      "exe": "dubseestar.exe",
       "accent": "#ff9320",
       "category": "developpement"
     },
     {
       "id": "dubAstroLog",
-      "name": "dubAstroLog (Pré-Bêta)",
+      "name": "dubAstroLog BETA",
       "mark": "dAL",
-      "summary": "Application de logs d'observations Astronomique",
+      "summary": "log book d'observations/astrophoto Astronomique",
       "repo": "Creations-Daniel-Dube/dubastrolog",
       "exe": "dubastrolog.exe",
       "accent": "#ff9320",
-      "category": "general"
+      "category": "developpement"
     },
     {  "id": "dubPlanetar",
-      "name": "dubPlanetar (Bêta)",
+      "name": "dubPlanetar",
       "mark": "dPL",
-      "summary": "Application de bureau pour visualiser les planètes et la Lune telles qu'elles apparaîtraient dans un télescope, à un instant donné, avec les vraies tailles angulaires et les phases d'éclairage.",
+      "summary": "Simulateur/Éphémérides avec vision réaliste des planètes/satellites, les comètes, la Lune et Le Soleil",
       "repo": "Creations-Daniel-Dube/dubplanetar",
       "exe": "dubPlanetar.exe",
       "accent": "#ff9320",
@@ -88,13 +88,13 @@
     },
     {
       "id": "dubDSLR",
-      "name": "dubDSLR (À VENIR)",
+      "name": "dubDSLR BETA",
       "mark": "dSS",
-      "summary": "Application de contrôle dubDSLR",
+      "summary": "Application de contrôle de caméras Canon",
       "repo": "Creations-Daniel-Dube/dubDSLR",
       "exe": "dubDSLR.exe",
       "accent": "#ff9320",
-      "category": "projets"
+      "category": "developpement"
     }
   ]
 }

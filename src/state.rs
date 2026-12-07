@@ -155,18 +155,19 @@ pub(crate) fn agent_debug_log(
 ) {
     use std::io::Write;
     #[derive(Serialize)]
+    #[serde(rename_all = "camelCase")]
     struct Entry<'a> {
-        sessionId: &'static str,
-        hypothesisId: &'a str,
+        session_id: &'static str,
+        hypothesis_id: &'a str,
         location: &'a str,
         message: &'a str,
         data: serde_json::Value,
         timestamp: u128,
-        runId: &'static str,
+        run_id: &'static str,
     }
     let Ok(line) = serde_json::to_string(&Entry {
-        sessionId: "da2fc9",
-        hypothesisId: hypothesis_id,
+        session_id: "da2fc9",
+        hypothesis_id,
         location,
         message,
         data,
@@ -174,7 +175,7 @@ pub(crate) fn agent_debug_log(
             .duration_since(std::time::UNIX_EPOCH)
             .map(|d| d.as_millis())
             .unwrap_or(0),
-        runId: "pre-fix",
+        run_id: "pre-fix",
     }) else {
         return;
     };
